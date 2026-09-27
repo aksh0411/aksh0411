@@ -16,7 +16,7 @@ I enjoy building interactive web experiences, working with databases, and coding
 
 ## 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/)
+Not so social!!
 
 ---
 
