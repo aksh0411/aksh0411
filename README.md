@@ -5,7 +5,7 @@
 I enjoy building interactive web experiences, working with databases, and coding random things just to see how they work.
 
 - 🎨 Mainly focused on frontend development and interactive UI
-- 🗄️ Interested in databases, especially PostgreSQL and SQL
+- 🗄️ Interested in databases, especially PostgreSQL
 - 🐍 Using Python for projects, automation, data and experimentation
 - 🔍 I like exploring how things work by actually building them
 - 🧪 Coding random stuff for fun and learning along the way
